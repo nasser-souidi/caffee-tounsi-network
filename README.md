@@ -1,6 +1,4 @@
-# caffee-tounsi-network
-Enterprise network infrastructure designed and simulated with Cisco Packet Tracer, including VLAN segmentation, Router-on-a-Stick, DHCP, ACL, Guest Wi-Fi isolation and SSH administration.
-# Caffee Tounsi — Enterprise Network Infrastructure
+
 
 ## 📌 Project Overview
 
